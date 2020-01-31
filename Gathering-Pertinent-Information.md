@@ -53,6 +53,28 @@ Second mode is set mode, here we set values for each winding using keypad. When 
 This is a simple DIY based automatic thread/coil winding machine which can be built in home also.
 
 Link to the video:-
+
+## **COMPONENTS REQUIRED FOR THE PROJECT**
+
+| Sl.No | components or parts used | Mechanism/Working principle involved | Links |
+|---|----------------|--------------------|--------------------|    
+| 1.| Arduino Mega 2560 + USB Cable | Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.|            |
+| 2.| IR sensor Module |  IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. |        |
+| 3.| Stepper motor 28BYJ48 5 volts | Rotating mechanism.|       |
+| 4.| Stepper motor driver module ULN2003 | A stepper motor drive is a circuit which is used to drive or run a stepper ... a micontroller or a microprocessor); A driver IC to handle the motor ... Check two port pins for operating mode (00-stop, 01-wave drive,10-full step, ...|           |
+| 5.| LED’s | Indication and lighting.|         |
+| 6.| Silk thread | Raw material.|          |
+| 7.| Plastic boards | Mechanical strength.|       |
+| 8. | Single strand wire | Connections. |        |
+
+## **DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
+
+In electrical engineering, coil winding is the manufacture of electromagnetic coils. Coils are used as components of circuits, and to provide the magnetic ﬁeld of motors, transformers, and generators, and in the manufacture of loudspeakers and microphones. The shape and dimensions of a winding are designed to fulﬁll the particular purpose. Parameters such as inductance, Q factor, insulation strength, and strength of the desired magnetic ﬁeld greatly inﬂuence the design of coil windings. Coil winding can be structured into several groups regarding the type and geometry of the wound coil. Mass production of electromagnetic coils relies on automated machinery.
+
+**Principles:-**
+
+Eﬃcient coils minimize the materials and volume required for a given purpose. The ratio of the area of electrical conductors, to the provided winding space is called "ﬁll factor". Since round wires will always have some gap, and wires also have some space required for insulation between turns and between layers, the ﬁll factor is always smaller than one. To achieve higher ﬁll factors, rectangular or ﬂat wire can be used.
+
 ## **COST ESTIMATION FOR THE PROJECT**
 After collecting information for our machine from various sources the estimated budget for the project is:-
 
