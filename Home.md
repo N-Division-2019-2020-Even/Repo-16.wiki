@@ -1,6 +1,6 @@
 # **welcome to Team 16**
 ## **A REPORT ON ENGINEERING EXPLORATION PROJECT:-**
-## **"AUTOMATIC WINDING MACHINE"**
+## **AUTOMATIC WINDING MACHINE**
 **TEAM MEMBERS:-**
 
 | Name | roll no |
