@@ -39,7 +39,6 @@ Features of this machine are:-
 * 	Update the status of the machine to the user
 
 **Experimental work:-**
-***
 
 
 In this project, threads are winded automatically and the machine is controlled by three sensor.
