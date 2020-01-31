@@ -1,4 +1,6 @@
 # **AUTOMATIC WINDING MACHINE**
+## **NEED STATEMENT**
+ Wire wounded coils are used in motors, solenoids, inductors, and many other electrical equipments. Today, coil windings are no more preferred by labors. Industrial machines are much efficient and fast in doing this job. An industry which manufactures such machines is interested in making ready small scale demo machine.
 ## **INTRODUCTION**
 
 A winding machine winds a material such as metal wire, thread, or paper , on to a core, spool, or bobbin.There are several  different types of winding machines, from simple manual feed machines to complex computer-numeric-control(CNC) machines.
