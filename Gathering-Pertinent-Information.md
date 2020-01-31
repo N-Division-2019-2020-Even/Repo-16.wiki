@@ -54,7 +54,20 @@ Second mode is set mode, here we set values for each winding using keypad. When 
 This is a simple DIY based automatic thread/coil winding machine which can be built in home also.
 
 Link to the video:-
+## **COST ESTIMATION FOR THE PROJECT**
+After collecting information for our machine from various sources the estimated budget for the project is:-
 
 
+* 	30 rpm dc motor:-200rs
+* 	Aurdino:- 900rs
+* 	Stepper motor:- 200 rs
+* 	Ir sensor:- 150rs
+* 	Channel relay module:- 150rs
+* 	Potentiometer 10k;- 80rs
+* 	Bread board 400points:- 200rs
+* 	Stripper:- 150rs
+* 	Single strand wire packet:-  200rs
+* 	Servo:- 180rs
+* 	Leds:- 50rs
 
 
