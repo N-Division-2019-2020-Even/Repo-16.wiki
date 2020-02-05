@@ -6,7 +6,7 @@
 | Name | roll no |
 |------|---------|
 | Shreyas N Bhambore | 1405 |
-| Aishwarya s Hegde | 1418 |
+| Aishwarya S Hegde | 1418 |
 | Niranjan Jigajinni | 1464 |
 | Prateek P Deshmukh | 1468 |
 
