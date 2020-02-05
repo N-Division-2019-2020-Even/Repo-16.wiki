@@ -12,7 +12,7 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 | 6.| After reaching  maximum roll diameter ribbon should cut off.| possible | function |
 | 7.| Does it reduce the labour requirement?| yes | objective |
 | 8.| Machine should consume less space | yes | objective |
-| 9.| It should stop after 30 tuns | yes | constraints |
+| 9.| It should stop after 100 turns | yes | constraints |
 | 10.| Wire should not get tangled | yes | functions |
 | 11.| Machine should not make much noise | yes | objective |
 | 12.| Machine should work for continuously without getting  much heated.| yes | functions |
