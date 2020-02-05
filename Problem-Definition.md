@@ -45,7 +45,7 @@ The aim of our project is to build an Automatic Winding machine. A winding machi
 
 ## **PROBLEM DEFINITION 1.2**
 
-The aim of our project is to build an Automatic Winding machine. A winding machine is a winder which is used for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc on a spool or a reel. In our winding machine, the material that we want to wind is silk thread. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space. The Machine should be portable. After reaching the maximum roll diameter the thread/ribbon should cut off. The thread should not get tangled. The machine should work continuously without getting heated. 
+The aim of our project is to build an Automatic Winding machine. A winding machine is a winder which is used for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc on a spool or a reel. In our winding machine, the material that we want to wind is silk thread. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space. The Machine should be portable. After reaching the maximum roll diameter the thread should cut off. The thread should not get tangled. The machine should work continuously without getting heated. 
 
 ## **PROBLEM DEFINITION 1.3**
 
