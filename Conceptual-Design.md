@@ -15,3 +15,12 @@
 
 
 ![Sketch 1](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/WhatsApp%20Image%202020-02-05%20at%201.33.21%20PM%20(1).jpeg)
+
+
+
+
+**Sketch 2**
+
+
+
+![Sketch 2](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/WhatsApp%20Image%202020-02-05%20at%201.33.21%20PM.jpeg)
