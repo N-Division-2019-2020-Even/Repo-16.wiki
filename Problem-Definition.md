@@ -37,7 +37,6 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 * One roll should include 30 turns.
 * Budget of  machine is 4000/-
 * It should consume 3 minutes to wind one roll.
-* Thickness of ribbon is 3.5mm.
 * Machine should stop after one roll.
 
 
@@ -52,5 +51,5 @@ The aim of our project is to build an Automatic Winding machine. A winding machi
 ## **PROBLEM DEFINITION 1.3**
 
 
-The aim of our project is to build an Automatic Winding machine. A winding machine is a winder which is used for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc on a spool or a reel. In our winding machine, the material that we want to wind is satin ribbon. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space. The Machine should be portable. After reaching the maximum roll diameter the thread/ribbon should cut off. The wire should not get tangled. The machine should work continuously without getting heated. The roll required for the machine will generally include 30 turns. The budget of our machine is Rs 4000/-. To wind one roll, the machine should consume 3 minutes. The thickness of the ribbon should be 3.5mm. The machine should stop after completion of 30 turns of the motor.
+The aim of our project is to build an Automatic Winding machine. In our winding machine, the material that we want to wind is satin ribbon. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space. The Machine should be portable. After reaching the maximum roll diameter the thread/ribbon should cut off. The wire should not get tangled. The machine should work continuously without getting heated. The roll required for the machine will generally include 30 turns. The budget of our machine is Rs 4000/-. To wind one roll, the machine should consume 3 minutes. The machine should stop after completion of 30 turns of the motor.
 	
