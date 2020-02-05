@@ -9,7 +9,7 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 | 3.| Whats the budget of your machine?| 4000/-| Constrains |
 | 4.| How much time it consumes to wind one roll?| 3 minutes | Constrains |
 | 5.| The machine should be portable.| It is portable | objective |
-| 6.| After reaching  maximum roll diameter ribbon should cut off.| possible | function |
+| 6.| After reaching  maximum roll diameter thread should cut off.| possible | function |
 | 7.| Does it reduce the labour requirement?| yes | objective |
 | 8.| Machine should consume less space | yes | objective |
 | 9.| It should stop after 100 turns | yes | constraints |
