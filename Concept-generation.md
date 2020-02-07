@@ -29,3 +29,5 @@ The best selected concept is :- **Design 2**
 | 1 | easy to handle |  Datum  | Because it runs on Ac current and doesnt  require any muscular energy.so it is easy to handle.
 |2| Reduces labour requirement|  Datum |As it is a automatic winding machine it partially reuces labour requirement|
 |3|Consumes less cost| Datum| As compared to other winding machines , components used are less costleir|
+|4| Use of standard parts| Datum| Parts which are used for this machine are easily available like sensors,crank belt |
+|5|Machine should be portable| Datum| Due to size of machine , it is not portable|
