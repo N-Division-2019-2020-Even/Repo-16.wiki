@@ -54,6 +54,8 @@ Second mode is set mode, here we set values for each winding using keypad. When 
 ## **DIY PROJECTS**
 • DIY-coil winding machine
 
+![diy](https://tse3.mm.bing.net/th?id=OIP.N975KT6ge5DmcX27sbgdwQHaHa&pid=Api&P=0&w=300&h=300)
+
 This is a simple DIY based automatic thread/coil winding machine which can be built in home also.
 
 Link to the video:-
