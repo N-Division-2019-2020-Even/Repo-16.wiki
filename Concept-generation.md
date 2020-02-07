@@ -27,4 +27,5 @@ The best selected concept is :- **Design 2**
 | DESIGN NO. | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |-------------|---------|-------------|---------------|
 | 1 | easy to handle |  Datum  | Because it runs on Ac current and doesnt  require any muscular energy.so it is easy to handle.
-|2| 
+|2| Reduces labour requirement| As it is a automatic winding machine it partially reuces labour requirement|
+|3|
