@@ -23,6 +23,7 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 * It should reduce the labour requirement.
 * Machine should not make much noise.
 * Machine should consume less space.
+* The machine is portable.
 
 ## **1.2 ESTABLISHING FUNCTIONS**
 
