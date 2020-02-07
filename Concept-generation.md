@@ -26,4 +26,4 @@ The best selected concept is :- **Design 2**
 
 | DESIGN NO. | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |-------------|---------|-------------|---------------|
-| 1 | easy to handle | 
+| 1 | easy to handle |  
