@@ -36,8 +36,8 @@ The best selected concept is :- **Design 2**
 | | consume less cost | 3| compared to datum, design 2 has parts like dc motors, stepper motors, pulleys, LCD display which are cheap and readily available in the market | 
 | | use of standard parts | 5 | datum has parts which are a bit costly and not readily available but design 2 has standard electro mechanical components which are in trend and easily available|
 || machine should be portable| 4| compared to datum design 2 has components which are light in weight and smaller in size so it can be easily moved from one place to other |
-|3| easy to handle|-8|Here components used are toroidal core drive capston which makes it as a complex machine and it is not easy yo handle|
-| | Reduces labour requirement |6| Compared to daytum , the machine has features like counting the turns automatic stop after required time which reduces manual work|
+|3| easy to handle|-8|Here components used are toroidal core ,drive capston which makes it as a complex machine and it is not easy to handle|
+| | Reduces labour requirement |6| Compared to datum , the machine has features like counting the turns automatic stop after required time which reduces manual work|
 | |Consumes less cost|-6| Compared to datum components which are used for machine like Toroidal core, tension spring are bit costly |
 | | Use of standard parts|-5|Compared to datum components used are complex and it is not readily available in the market|
 | |Machine should be portable|-4|components used for toroidal winding machine are heavy and not easily portable compared to datum|
