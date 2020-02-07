@@ -69,7 +69,14 @@ https://youtu.be/K8rCz-_9qYI
 
 | Sl.No | components or parts used | Mechanism/Working principle involved | Links |
 |---|----------------|--------------------|--------------------|    
-| 1.| Arduino Mega 2560 + USB Cable | Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.|            |
+| 1.| Arduino Mega 2560 + USB Cable | Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.| 1	Arduino Mega 2560 + USB Cable 	Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.	https://www.google                                                  . com/search?q
+=audino+workin                     g&oq=a&aqs=chrome                                                                .0 .69i59j69i57j0i2                            71l3j69i60j69i61j69i60.
+1446j0j7&sourceid=                      chrome&ie=UTF-8
+
+
+
+
+           |
 | 2.| IR sensor Module |  IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. |        |
 | 3.| Stepper motor 28BYJ48 5 volts | Rotating mechanism.|       |
 | 4.| Stepper motor driver module ULN2003 | A stepper motor drive is a circuit which is used to drive or run a stepper ... a micontroller or a microprocessor); A driver IC to handle the motor ... Check two port pins for operating mode (00-stop, 01-wave drive,10-full step, ...|           |
