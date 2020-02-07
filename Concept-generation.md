@@ -17,8 +17,8 @@
 | Use of standard parts | 5 | Datum | + | _ | 0 |
 |Machine should be portable | 4 | Datum | + | -| +|
 | + SCORE|   | 0 | 32 | 06 | 12 |
-| - SCORE |    | 0   | 0    | -23 | -6|
-| TOTAL |   | 0 | 32 | -17 | 6 |
+| - SCORE |    | 0   | 0   | -23 | -6|
+| TOTAL |   | 0 |32 |-17 |6 |
 
 The best selected concept is :- **Design 2**
 
