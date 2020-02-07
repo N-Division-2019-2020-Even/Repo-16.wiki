@@ -14,7 +14,7 @@
 | The machine should be easy to handle | 8  |  Datum       |  +         |     -     |  +       |
 | Machine should reduce labor requirement | 6 |  Datum     |  ++        |    +     | - |
 | Machine should consume less cost | 3 | Datum | + | -- | 0 |
-| Use of standard parts | 5 | Datum | + | _ | 0 |
+| Use of standard parts | 5 | Datum | + | - | 0 |
 |Machine should be portable | 4 | Datum | + | -| +|
 | + SCORE|   | 0 | 32 | 06 | 12 |
 | - SCORE |    | 0   | 0   | -23 | -6|
