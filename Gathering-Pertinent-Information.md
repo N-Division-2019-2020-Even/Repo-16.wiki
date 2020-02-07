@@ -69,9 +69,9 @@ https://youtu.be/K8rCz-_9qYI
 
 | Sl.No | components or parts used | Mechanism/Working principle involved | Links |
 |---|----------------|--------------------|--------------------|    
-| 1.| Arduino Mega 2560 + USB Cable | Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.| 1	Arduino Mega 2560 + USB Cable 	Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.	https://www.google                                                  . com/search?q
-=audino+workin                     g&oq=a&aqs=chrome                                                                .0 .69i59j69i57j0i2                            71l3j69i60j69i61j69i60.
-1446j0j7&sourceid=                      chrome&ie=UTF-8
+| 1.| Arduino Mega 2560 + USB Cable | Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.| 	https://www.google                                                  . com/search?q
+=audino+workin                     g&oq=a&aqs=chrome                                                                .0.69i59j69i57j0i2                            71l3j69i60j69i61j69i60.
+1446j0j7&sourceid=                      chrome&ie=UTF-8 |
 
 
 
