@@ -12,13 +12,13 @@
 | OBJECTIVES | WEIGHTAGE | DESIGN 1 | DESIGN 2 |  DESIGN 3 | DESIGN 4 |
 |------------|-----------|----------|----------|-----------|----------|
 | The machine should be easy to handle | 8  |  Datum       |  +         |     -     |  +       |
-| machine should reduce labor requirement | 6 |  Datum     |  ++        |    -      | - |
+| machine should reduce labor requirement | 6 |  Datum     |  ++        |    +     | - |
 | machine should consume less cost | 3 | Datum | + | -- | 0 |
-| use of standard parts | 5 | Datum | + | ++ | 0 |
+| use of standard parts | 5 | Datum | + | _ | 0 |
 |machine should be portable | 4 | Datum | + | -| +|
-| + score |   | 0 | 32 | 10 | 12 |
-| - score |    | 0   | 0    | -24 | -6|
-| Total |   | 0 | 32 | -14 | 6 |
+| + score |   | 0 | 32 | 06 | 12 |
+| - score |    | 0   | 0    | -17 | -6|
+| Total |   | 0 | 32 | -11 | 6 |
 
 The best selected concept is :- **Design 2**
 
@@ -27,7 +27,12 @@ The best selected concept is :- **Design 2**
 | DESIGN NO. | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |-------------|---------|-------------|---------------|
 | 1 | easy to handle |  Datum  | Because it runs on Ac current and doesnt  require any muscular energy.so it is easy to handle.
-|2| Reduces labour requirement|  Datum |As it is a automatic winding machine it partially reuces labour requirement|
-|3|Consumes less cost| Datum| As compared to other winding machines , components used are less costleir|
-|4| Use of standard parts| Datum| Parts which are used for this machine are easily available like sensors,crank belt |
-|5|Machine should be portable| Datum| Due to size of machine , it is not portable|
+|| Reduces labour requirement|  Datum |As it is a automatic winding machine it partially reuces labour requirement|
+||Consumes less cost| Datum| As compared to other winding machines , components used are less costleir|
+|| Use of standard parts| Datum| Parts which are used for this machine are easily available like sensors,crank belt |
+||Machine should be portable| Datum| Due to size of machine , it is not portable|
+|2| easy to handle | 8 | compared to datum, design 2 has less complexity and easy to operate| 
+|| Reduces labour requirement | 12 | compared to datum, design 2 has an automatic cutting mechanism and display of no of turns, hence it reduces manual work | 
+| | consume less cost | 3| compared to datum, design 2 has parts like dc motors, stepper motors, pulleys, LCD display which are cheap and readily available in the market | 
+| | use of standard parts | 5 | datum has parts which are a bit costly and not readily available but design 2 has standard electro mechanical components which are in trend and easily available|
+|| machine should be portable| 4| compared to datum design 2 has components which are light in weight and smaller in size so it can be easily moved from one place to other |
