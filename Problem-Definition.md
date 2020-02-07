@@ -4,25 +4,25 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 
 | SL.NO | QUESTIONS | ANSWERS | CATEGORY |
 |---|--------|---------|----------|
-| 1.| Which kind of material you want to wind?| Silk thread | Objective |
+| 1.| The machine should be easy to handle | yes | Objective |
 | 2.| How many turns you want to include in one roll? | 100 each | Constrains |
 | 3.| Whats the budget of your machine?| 4000/-| Constrains |
 | 4.| How much time it consumes to wind one roll?| 3 minutes | Constrains |
 | 5.| The machine should be portable.| It is portable | objective |
 | 6.| After reaching  maximum roll diameter thread should cut off.| possible | function |
 | 7.| Does it reduce the labour requirement?| yes | objective |
-| 8.| Machine should consume less space | yes | objective |
+| 8.| Machine should contain standard parts | yes | objective |
 | 9.| It should stop after 100 turns | yes | constraints |
 | 10.| Wire should not get tangled | yes | functions |
-| 11.| Machine should not make much noise | yes | objective |
+| 11.| Machine should consume less cost | yes | objective |
 | 12.| Machine should work for continuously without getting  much heated.| yes | functions |
 
 ## **1.1 IDENTIFYING CLIENT'S OBJECTIVE**
 
-* The material should be Silk Thread.
+* The machine should be easy to handle.
 * It should reduce the labour requirement.
-* Machine should not make much noise.
-* Machine should consume less space.
+* Machine should consume less cost.
+* The machine should contain standard parts.
 * The machine is portable.
 
 ## **1.2 ESTABLISHING FUNCTIONS**
