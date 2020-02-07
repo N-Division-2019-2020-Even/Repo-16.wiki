@@ -19,3 +19,5 @@
 | + score |   | 0 | 32 | 10 | 12 |
 | - score |    | 0   | 0    | -24 | -6|
 | Total |   | 0 | 32 | -14 | 6 |
+
+The best selected concept is :- **Design 2**
