@@ -26,11 +26,11 @@ The best selected concept is :- **Design 2**
 
 | DESIGN NO. | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
 |-------------|---------|-------------|---------------|
-| 1 | Easy to handle |  Datum  | Because it runs on Ac current and doesnt  require any muscular energy.so it is easy to handle.
-|| Reduces labour requirement|  Datum |As it is a automatic winding machine it partially reuces labour requirement|
-||Consumes less cost| Datum| As compared to other winding machines , components used are less costleir|
-|| Use of standard parts| Datum| Parts which are used for this machine are easily available like sensors,crank belt |
-||Machine should be portable| Datum| Due to size of machine , it is not portable|
+| 1 | Easy to handle |  0  | Because it runs on Ac current and does not require any muscular energy.so it is easy to handle.
+|| Reduces labour requirement|  0|As it is a automatic winding machine it partially reduces labour requirement|
+||Consumes less cost| 0| As compared to other winding machines , components used are less costlier|
+|| Use of standard parts| 0| Parts which are used for this machine are easily available like sensors,crank belt |
+||Machine should be portable| 0| Due to size of machine , it is not portable|
 |2| Easy to handle | 8 | Compared to datum, design 2 has less complexity and easy to operate| 
 || Reduces labour requirement | 12 | Compared to datum, design 2 has an automatic cutting mechanism and display of no of turns, hence it reduces manual work | 
 | | Consume less cost | 3| Compared to datum, design 2 has parts like dc motors, stepper motors, pulleys, LCD display which are cheap and readily available in the market | 
