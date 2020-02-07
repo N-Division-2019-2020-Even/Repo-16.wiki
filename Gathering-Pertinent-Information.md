@@ -74,7 +74,7 @@ https://youtu.be/K8rCz-_9qYI
 | 3.| Stepper motor 28BYJ48 5 volts | Rotating mechanism.|https://robu.in/product/grade-a-quality-orange-12v-60-rpm-johnson-geared-dc-motor/   |
 | 4.| Stepper motor driver module ULN2003 | A stepper motor drive is a circuit which is used to drive or run a stepper ... a micontroller or a microprocessor); A driver IC to handle the motor ... Check two port pins for operating mode (00-stop, 01-wave drive,10-full step, ...|https://www.google.com/search?sxsrf=ACYBGNTbDfpV7dqRXXX2tAsstGO_WT1isg:1580390038510&q=ir+sensor+module+working&spell=1&sa=X&ved=2ahUKEwi6i-jWs6vnAhUqxjgGHZxcCAoQBSgAegQIDxAn      |
 | 5.| LED’s | Indication and lighting.|https://www.searchnewworld.com/search/search2.html?partid=imnsknsch&p=+ir+sensor+moduleworking&subid=62212345|
-| 6.| Silk thread | Raw material.| https://www.google.com/search?sxsrf=ACYBGNSssG749TUPXJ55XHlhU4u2iQ2ILw%3A1580394915122&ei=o-kyXsWLB4ie9QPN257IBA&q=silk+thread+winding+machine &oq=silk+thread+win&gs_l=psy-ab.1.0.0j0i22i30l5.63399.65025..67682...0.2..0.732.1627.2-1j2j6-1......0....1..gws-wiz......0i71j0i67.DS2CTo2idT8|
+| 6.| Silk thread | Raw material.| https://www.google.com/search?sxsrf=ACYBGNSssG749TUPXJ55XHlhU4u2iQ2ILw%3A1580394915122&ei=o-kyXsWLB4ie9QPN257IBA&q=silk+thread+winding+machine&oq=silk+thread+win&gs_l=psy-ab.1.0.0j0i22i30l5.63399.65025..67682...0.2..0.732.1627.2-1j2j6-1......0....1..gws-wiz......0i71j0i67.DS2CTo2idT8|
 | 7.| Plastic boards | Mechanical strength.|https://www.youtube.com/watch?v=O2NjNXFxhXE|
 | 8. | Single strand wire | Connections. |https://www.youtube.com/watch?v=O2NjNXFxhXE|
 
