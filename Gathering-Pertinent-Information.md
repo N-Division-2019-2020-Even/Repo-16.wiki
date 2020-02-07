@@ -60,6 +60,8 @@ This is a simple DIY based automatic thread/coil winding machine which can be bu
 
 Link to the video:-
 
+[https://youtu.be/K8rCz-_9qYI](winding machine)
+
 ## **COMPONENTS REQUIRED FOR THE PROJECT**
 
 | Sl.No | components or parts used | Mechanism/Working principle involved | Links |
