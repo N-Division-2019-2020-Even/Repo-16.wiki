@@ -21,3 +21,9 @@
 | Total |   | 0 | 32 | -14 | 6 |
 
 The best selected concept is :- **Design 2**
+
+## **JUSTIFICATION**
+
+| DESIGN no | OBJECTIVE | SCORE GIVEN | JUSTIFICATION |
+|-------------|---------|-------------|---------------|
+| 1 | easy to handle | 
