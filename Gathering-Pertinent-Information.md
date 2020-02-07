@@ -70,15 +70,13 @@ https://youtu.be/K8rCz-_9qYI
 | Sl.No | components or parts used | Mechanism/Working principle involved | Links |
 |---|----------------|--------------------|---------------------------------------|    
 | 1.| Arduino Mega 2560 + USB Cable | Arduino board is connected to a computer via USB, where it connects then the user writes the Arduino code in the IDE ,then uploads it to the microcontroller which executes the code, interacting with inputs and outputs such as sensors, motors, and lights.|https://www.google.com/search?ei=1gw9XrHPDIqv9QPb7bTABA&q=arduino+mega&oq=arduino+mega&gs_l=psy-ab.3..0l2j0i131j0l7.545.5896..6321...0.0..0.468.1582.0j1j2j1j1......0....1..gws-wiz.dU3rJtZjwII&ved=0ahUKEwixkv7o8L7nAhWKV30KHds2DUgQ4dUDCAs&uact=5 |                                                                                                                                      
-| 2.| IR sensor Module |  IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. |https://www.google.com/search?sxsrf=ACYBGNS1YVSO3yMtEgooa2lFaWPbR9oYbA%3A1580389713716&ei=UdUyXtS2K7ec4-EP17Cp-Ac&q=+ir+sensor+moduleworking&oq=+ir+sensor+moduleworking&gs_l=psy-ab.3..0i7i30l4.201949.226570..226960...0.0..0.1632.13062.2-6j2j0j2j2j4j2......0....1..gws-wiz.......0i273j0i67j0i20i263j0i13j0.aAHuaNV6bgM&ved=0ahUKEwiUo_i7sqvnAhU3zjgGHVdYCn8Q4dUDCAs&uact=5                                                                       
-
-     |
-| 3.| Stepper motor 28BYJ48 5 volts | Rotating mechanism.|       |
-| 4.| Stepper motor driver module ULN2003 | A stepper motor drive is a circuit which is used to drive or run a stepper ... a micontroller or a microprocessor); A driver IC to handle the motor ... Check two port pins for operating mode (00-stop, 01-wave drive,10-full step, ...|           |
-| 5.| LED’s | Indication and lighting.|         |
-| 6.| Silk thread | Raw material.|          |
-| 7.| Plastic boards | Mechanical strength.|       |
-| 8. | Single strand wire | Connections. |        |
+| 2.| IR sensor Module |  IR sensor consists of an IR LED and an IR Photodiode; together they are called as Photo – Coupler or Opto – Coupler. When the IR transmitter emits radiation, it reaches the object and some of the radiation reflects back to the IR receiver. |https://www.google.com/search?sxsrf=ACYBGNS1YVSO3yMtEgooa2lFaWPbR9oYbA%3A1580389713716&ei=UdUyXtS2K7ec4-EP17Cp-Ac&q=+ir+sensor+moduleworking&oq=+ir+sensor+moduleworking&gs_l=psy-ab.3..0i7i30l4.201949.226570..226960...0.0..0.1632.13062.2-6j2j0j2j2j4j2......0....1..gws-wiz.......0i273j0i67j0i20i263j0i13j0.aAHuaNV6bgM&ved=0ahUKEwiUo_i7sqvnAhU3zjgGHVdYCn8Q4dUDCAs&uact=5|
+| 3.| Stepper motor 28BYJ48 5 volts | Rotating mechanism.|https://robu.in/product/grade-a-quality-orange-12v-60-rpm-johnson-geared-dc-motor/   |
+| 4.| Stepper motor driver module ULN2003 | A stepper motor drive is a circuit which is used to drive or run a stepper ... a micontroller or a microprocessor); A driver IC to handle the motor ... Check two port pins for operating mode (00-stop, 01-wave drive,10-full step, ...|https://www.google.com/search?sxsrf=ACYBGNTbDfpV7dqRXXX2tAsstGO_WT1isg:1580390038510&q=ir+sensor+module+working&spell=1&sa=X&ved=2ahUKEwi6i-jWs6vnAhUqxjgGHZxcCAoQBSgAegQIDxAn      |
+| 5.| LED’s | Indication and lighting.|https://www.searchnewworld.com/search/search2.html?partid=imnsknsch&p=+ir+sensor+moduleworking&subid=62212345|
+| 6.| Silk thread | Raw material.| https://www.google.com/search?sxsrf=ACYBGNSssG749TUPXJ55XHlhU4u2iQ2ILw%               3A1580394915122&ei=o-kyXsWLB4ie9QPN257IBA&q=silk+thread+winding+machine &oq=silk+thread+win&gs_l=psy-ab.1.0.0j0i22i30l5.63399.65025..67682...0.2..0.732.1627.2-1j2j6-1......0....1..gws-wiz......0i71j0i67.DS2CTo2idT8|
+| 7.| Plastic boards | Mechanical strength.|https://www.youtube.com/watch?v=O2NjNXFxhXE|
+| 8. | Single strand wire | Connections. |https://www.youtube.com/watch?v=O2NjNXFxhXE|
 
 ## **DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
 
