@@ -16,6 +16,6 @@
 | machine should consume less cost | 3 | Datum | + | -- | 0 |
 | use of standard parts | 5 | Datum | + | ++ | 0 |
 |machine should be portable | 4 | Datum | + | -| +|
-| + score |    | 
-| - score |
-| Total |
+| + score |   | 0 | 32 | 10 | 12 |
+| - score |    | 0   | 0    | -24 | -6|
+| Total |   | 0 | 32 | -14 | 6 |
