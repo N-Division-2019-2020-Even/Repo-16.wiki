@@ -10,6 +10,8 @@ Many industries use these devices , including textile, electronics and wire indu
 
 An automated system ultimately aims to reduce man power and laborious monotonous task. Like wise, in this project the target is to develop one such intelligent automated system to outdo manual winding process.
 
+![winding machine](https://www.kitronik.co.uk/wp/wp-content/uploads/2014/07/thread_winding_machine_hack_560_03.jpg)
+
 **Types of winding machine:-**
 * Coil winding machine
 * Film winding machine
