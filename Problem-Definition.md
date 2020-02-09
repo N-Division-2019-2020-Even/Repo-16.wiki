@@ -15,7 +15,6 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 | 9.| It should stop after 100 turns | yes | constraints |
 | 10.| Wire should not get tangled | yes | functions |
 | 11.| Machine should consume less cost | yes | objective |
-| 12.| Machine should work for continuously without getting  much heated.| yes | functions |
 
 ## **1.1 IDENTIFYING CLIENT'S OBJECTIVE**
 
@@ -30,7 +29,7 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 * The  machine should be  portable.
 * After reaching maximum roll diameter it should cut off.
 * Wire should not get tangled.
-* Machine should work continuously without getting heated.
+
 
 ## **1.3 IDENTIFYING CONSTRAINTS**
 
