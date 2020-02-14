@@ -9,12 +9,15 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 | 3.| Whats the budget of your machine?| 4000/-| Constrains |
 | 4.| How much time it consumes to wind one roll?| 3 minutes | Constrains |
 | 5.| The machine should be portable.| It is portable | objective |
-| 6.| After reaching  maximum roll diameter thread should cut off.| possible | function |
+| 6.| The machine should cut off the thread after completion of winding .| possible | function |
 | 7.| Does it reduce the labour requirement?| yes | objective |
 | 8.| Machine should contain standard parts | yes | objective |
 | 9.| It should stop after 100 turns | yes | constraints |
-| 10.| Wire should not get tangled | yes | functions |
+| 10.| The machine should hold the thread. | yes | functions |
 | 11.| Machine should consume less cost | yes | objective |
+| 12.| The machine should hold the spool | yes | functions|
+| 13.| The machine should display a messaage after completion of winding.| yes | functions|
+| 14.| The machine should display the number of turns set by the user. |
 
 ## **1.1 IDENTIFYING CLIENT'S OBJECTIVE**
 
@@ -26,9 +29,11 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 
 ## **1.2 ESTABLISHING FUNCTIONS**
 
-* The  machine should be  portable.
-* After reaching maximum roll diameter it should cut off.
-* Wire should not get tangled.
+* The machine should hold the thread.
+* The machine should hold the spool.
+* The machine should display the number of turns set by the user.
+* The machine should display a message after completion of winding.
+* The machine should cut off the thread when winding is completed.
 
 
 ## **1.3 IDENTIFYING CONSTRAINTS**
