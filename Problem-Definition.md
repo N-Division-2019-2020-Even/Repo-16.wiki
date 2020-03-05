@@ -17,7 +17,7 @@ Wire winded coils are used in motors, solenoids ,inductors and many other electr
 | 11.| Machine should consume less cost | yes | objective |
 | 12.| The machine should hold the spool | yes | functions|
 | 13.| The machine should display a messaage after completion of winding.| yes | functions|
-| 14.| The machine should display the number of turns set by the user. |
+| 14.| The machine should display the number of turns set by the user. |yes| functions |
 
 ## **1.1 IDENTIFYING CLIENT'S OBJECTIVE**
 
