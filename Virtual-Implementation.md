@@ -1,0 +1,16 @@
+## **BILL OF MATERIALS**
+|sl.no|part name|material with which it is made up of|specification of the part|quantity required|fabrication process is needed|
+|---|--------|-----------|---------|-------|-------|
+|1| Base|foam sheet| Dense, high strength 3mm,12*12 inches|1|cutting and bending|
+|2|Housing of micro controller|Acrylic sheet|	(8*8) inches|1|	Cutting and bending|
+|3|Dc geared motor|-|	30 rpm,12v|	1|-|
+|4|cutter|	Blade|	Medium size|	1|-|
+|5|Micro Servo motor|		5gm-cm,360 rotation|	2|	-|
+|6|Gears|-|	medium|	2|-|
+|7|Micro controller|	Arduino mega|	AT2560|	1|	-|
+|8|Motor driver|	-|	L298N|	1|	-|
+|9|Photo electric speed sensors|-|	5v,0.3mm|	1|-|
+|10|L-TYPE clamp|	-|	medium|	8|	-|
+|11|Belt |	Rubber sheet|	25cm long and 5cm width with rough surface and strength|	1	|stitching|
+|12|roller|	Aluminium rod	|10cm long and 1cm width and hollow|	2	|cutting|
+|13|Bolt, nuts and washers|		3/8inch *2 inch and set	30	|-|20|-|
