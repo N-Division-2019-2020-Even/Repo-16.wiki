@@ -50,10 +50,14 @@ The aim of our project is to build an Automatic Winding machine. A winding machi
 
 ## **PROBLEM DEFINITION 1.2**
 
-The aim of our project is to build an Automatic Winding machine. A winding machine is a winder which is used for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc on a spool or a reel. In our winding machine, the material that we want to wind is silk thread. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space and cost. It should be easy to operate. The Machine should be portable. After reaching the maximum roll diameter the thread should cut off. The thread should not get tangled. 
+The aim of our project is to build an Automatic Winding machine. A winding machine is a winder which is used for wrapping string, twine, cord, thread, yarn, rope, wire, ribbon, tape, etc on a spool or a reel. In our winding machine, the material that we want to wind is silk thread. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space and cost. It should be easy to operate. The machine should hold the spool.
+The machine should hold the thread. The machine should display the no of turns set by the user. The machine should display 
+a message after completion of winding. The machine should cut the thread after the completion of winding. 
 
 ## **PROBLEM DEFINITION 1.3**
 
 
-The aim of our project is to build an Automatic Winding machine. In our winding machine, the material that we want to wind is silk thread. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space and cost. It should be easy to operate. The Machine should be portable. After reaching the maximum roll diameter the thread/ribbon should cut off. The wire should not get tangled. The roll required for the machine will generally include 100 turns. The budget of our machine is Rs 4000/-. To wind one roll, the machine should consume 3 minutes. The machine should stop after completion of 100 turns of the motor.
+The aim of our project is to build an Automatic Winding machine. In our winding machine, the material that we want to wind is silk thread. The machine should reduce the labor requirement. The Machine should not make much noise and it should consume less space and cost. It should be easy to operate.The machine should hold the spool.
+The machine should hold the thread. The machine should display the no of turns set by the user. The machine should display 
+a message after completion of winding. The machine should cut the thread after the completion of winding.  The roll required for the machine will generally include 100 turns. The budget of our machine is Rs 4000/-. To wind one roll, the machine should consume 3 minutes. The machine should stop after completion of 100 turns of the motor.
 	
