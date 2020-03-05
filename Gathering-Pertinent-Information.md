@@ -102,4 +102,8 @@ After collecting information for our machine from various sources the estimated 
 * 	Servo:- 180rs
 * 	Leds:- 50rs
 
-
+## **REFERENCES**
+* https://www.youtube.com/watch?v=05jpsSEF_Qs
+* https://www.youtube.com/watch?v=FovKKOP4ps4&t=86s
+* https://www.youtube.com/watch?v=-Ytb4N4A68s
+* https://www.youtube.com/watch?v=Ixln9wI0_uQ
