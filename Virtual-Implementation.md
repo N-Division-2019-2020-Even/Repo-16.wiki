@@ -22,6 +22,9 @@
 
 
 
-##**Circuit Diagram**
+## **Circuit Diagram**
 ![circuit](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/upload%20circuit.png)
+
+## **Flow Chart**
+![flowchart](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/upload%20flowchart.png)
 
