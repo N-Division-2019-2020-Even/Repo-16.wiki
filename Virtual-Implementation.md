@@ -20,3 +20,8 @@
 ## **3D Model**
 ![3d model](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/WhatsApp%20Image%202020-04-12%20at%208.32.08%20PM.jpeg)
 
+
+
+##**Circuit Diagram**
+![circuit](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/upload%20circuit.png)
+
