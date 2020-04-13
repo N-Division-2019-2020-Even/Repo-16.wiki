@@ -14,3 +14,9 @@
 |11|Belt |	Rubber sheet|	25cm long and 5cm width with rough surface and strength|	1	|stitching|
 |12|roller|	Aluminium rod	|10cm long and 1cm width and hollow|	2	|cutting|
 |13|Bolt, nuts and washers|		3/8inch *2 inch and set	30	|-|20|-|
+
+
+
+## **3D Model**
+https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/WhatsApp%20Image%202020-04-12%20at%208.32.08%20PM.jpeg
+
