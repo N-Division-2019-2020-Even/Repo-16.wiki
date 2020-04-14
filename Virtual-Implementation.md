@@ -29,5 +29,9 @@
 ![flowchart](https://github.com/N-Division-2019-2020-Even/Repo-16/blob/master/upload%20flowchart.png)
 
 ## **FUNCTION SPECIFICATIONS**
-
+|sl.no|Functions|specifications|
+|-----|---------|--------------|
+|1|The machine should hold the thread|A cylindrical spool of height 10 cm is used to store the thread.|
+|2|The machine should hold the spool|A rotating spool of length 8 cm and diameter 10 cm is held horizontally by two L shaped stands at a distance of 6 cm from the base.|
+|3|The machine should display the number of turns set by the user.|
 
