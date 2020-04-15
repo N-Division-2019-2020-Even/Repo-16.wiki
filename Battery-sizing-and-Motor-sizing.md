@@ -33,7 +33,11 @@
 2) ### **SERVO MOTOR**
     Number of servo motors used = 2
 
-   torque produced by each servo motor
+   Torque produced by each servo motor = 9.4 kg-cm
+
+
+## **BATTERY SIZING**
+
 
 
     
