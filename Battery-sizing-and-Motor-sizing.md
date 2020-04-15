@@ -30,5 +30,10 @@
 
   with reference to the rated torque, the speed of the motor should be 60 rpm.
 
+2) ### **SERVO MOTOR**
+    Number of servo motors used = 2
+
+   torque produced by each servo motor
+
 
     
