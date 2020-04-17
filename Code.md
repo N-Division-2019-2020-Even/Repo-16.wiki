@@ -1,169 +1,181 @@
-volatile boolean turn;
+const int clk=2;              //defining clk to arduino pin 2//
 
-volatile boolean up;
-
-const int CLK=2;// reading input clk//
-
-const int DT=3;//reading input dt//
-
-const int SW=4;//reading sw//
-
-#include<Servo.h>
-
-Servo servo1;//including servo motor//
-
-int p=0;//angular position of servo motor//
-
-#define motor_p1 10;//motor pins//
-
-#define motor_p2 11;
+const int dt=3;                //defining dt to arduino pin 3//
+ 
+const int sw=4;              //defining sw to arduino pin 4//
 
 
-void isr()
+int counter=0;            //initialising count to 0//
 
-{
-  delay(4);
+int state;               // state of clk//
 
-  if(digitalRead(CLK))
+int laststate;           //previous state of clk//
 
-  {
 
-    up=digitalRead(DT);
-  }
+#define motor_p1 5      //defining motor pin 1 to arduino pin 5//
 
-  else
+#define motor_p2 6      //defining motor pin 2 to arduino pin 6//
 
-  {
+#include Servo.h       //including library for servo motor//
 
-    up=!digitalRead(DT);
+Servo.servo1;
 
-    turn=true;
-  }
+Servo.servo2;
 
-}
+int p;                //defining angular position of servo motor 1//
 
+int q;                //defining angular position of servo motor 2//
+ 
 
 
 void setup() 
 
 {
-  pinMode(CLK,INPUT);
 
-  pinMode(DT,INPUT);
+  pinMode(clk.INPUT);    //setting encoder pins as inputs//
 
-  pinMode(SW,INPUT);
+  pinMode(dt,INPUT);
 
-  digitalWrite(SW,HIGH);
+  pinMode(sw,INPUT);
 
-
-  attachInterrupt(0,isr,FALLING);
-
-  Serial.begin(9600);
-
-  Serial.println("start");
-
-  pinMode(motor_p1,OUTPUT);
+  pinMode(motor_p1,OUTPUT);     //setting motor pins as outputs//
 
   pinMode(motor_p2,OUTPUT);
 
-  servo1.attach(8);
+  servo1.attach(7);            //setting outpins pins for servo motors 1 and 2//
 
-servo1.write(180);
+  servo2.attach(8);
+  
+  serial.begin(9600);
 
-  }
+  laststate=digitalRead(clk);    //reading the value of clk and storing it in last state//
 
+}
 
-void loop() 
+void loop()
 
 {
-  int Rotatoryposition=0;
 
- const int maxrotation=100;
+ state=digitalRead(clk);   //reading the value of clk and storing it in state//
 
- if(!(digitalRead(SW))// to check if button is pressed//
+ if(state!=laststate)      //comparing state and last state to check if the encoder is rotated//
 
  {
 
-  if(RotatoryPosition==0)
+  if(digitalRead(dt)!=state) //comapring st and state values//
 
   {
 
-    else
-
-    {
-      RotatoryPosition=0;
-
-      digitalWrite(motor_p1,LOW);//turn motor off
-
-      digitalWrite(motor_p2,LOW);
-
-      serial.print("reset ");
-
-      serial.println(Rotatoryposition);
-
-    }
+    counter++;              //if dt!=state encoder is rotated in clockwise direction and hence counter is incremented//
 
   }
 
-if(turn)//runs if rotation is detected//
-
-{
-
-  if(up)
+  else                      //if dt=state encoder is rotated in anticlockwise direction//
 
   {
 
-    RotatoryPosition++;//count of rotation is incremented//
-    
+    counter--;              //hence counter is decremented//
+
+  }
+
+  serial.println(counter);   //printing the counter value in serial monitor//
+
+   rotate(counter);          //calling rotate function to rotate the dc motor after setting the counter value//
+
+   servo1(p);                //calling servo1 function to run servo motor simulatneously//
+
+ }
+
+ if(digitalRead(sw)!=1)     //if switch is pressed counter is made 0//
+
+ { 
+                             
+  counter=0;
+
+  serial.println(counter);   //printing counter value in serial monitor//
+
+ }
+
+laststate=state;           //giving the value of state to last state//
+
+}
+
+servo2(q);                //calling servo2 function to run servo motor 2 for cutting//
+
+}
+
+
+void rotate(int counter)
+
+{
+
+  int i;                      //initialising i;
+
+  for(i=0;i<=counter;i++)
+
+  {
+
+    digitalWrite(motor_p1,HIGH);    //motor rotates in one direction//
+
+    digitalWrite(motor_p2,LOW);
+
+  }
+
+   digitalWrite(motor_p1,LOW);       //motor stops//
+
+   digitalWrite(motor_p2,LOW);
+
+  return;                          //returns back to the loop function//
+
+}
+
+void servo1(int p)
+
+{
+
+  for(p=140;p<=170;p++)
+
+  {
+
+    servo1.write(p);         //servo motor runs in one direction//
+
+    delay(10);
+
+  }
+
+  for(p=170;p>=140;p--)
+
+  {
+
+    servo1.write(p);         //servo motor runs in opposite direction//
+
+    delay(10);
+
+}
+
+void servo2(int q)
+
+{
+
+  for(q=0;q<=180;q++)
+
+  {
+
+    servo1.write(q);       //servo motor runs in one direction//
+
+    delay(20);
+
+  }
+
+   for(q=180;q<=0;q--)
+
+  {
+
+    servo1.write(q);     //servo motor runs in opposite direction//
+
+    delay(20);
+
   }
 
 }
 
-else
-
-{ 
-
-  turn=false;//remain off if rotation is not detected//
-
-}
-
-
-if(rotatoryposition>0&&rotatoryposition<100)
-
-{
-  digitalWrite(motor_p1,HIGH);//motor runs in forward direction//
-
-  digitalWrite(motor_p2,HIGH);
-
-  for(p=140;p<170;p++)//servo motor goes from 140 to 170 degrees
-
-{
-
-  servo1.write(p);
-
-  delay(100);
-}
-
-for(p=170;p>=140;p--)//servo motor goes from 170 to 140 degrees
-
-{
-
-  servo1.write(p);
-
-  delay(100);
-
-else
-
-{
-
-  serial.print("max no of turns reached");//if max position is exceeded//
-
-}
-
-
-
-}
-
-}
-
-}
