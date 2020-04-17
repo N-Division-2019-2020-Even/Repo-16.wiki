@@ -42,7 +42,7 @@
 
     maximum current drawn by dc motor = 300mA
   
-    maximum current drawn by servo motor = 2500mA
+    maximum current drawn by servo motor = 200mA
 
     no of dc motors used = 1
 
@@ -52,11 +52,11 @@
 
     I = (current drawn by motor) x (running time) x (no of motors used)
 
-      = (300 x 3 x 1) + (2500 x 3 x 2)
+      = (300 x 3 x 1) + (200 x 3 x 2)
 
-      = 15900 mAh
+      = 2100 mAh
 
-      = 15.9 Ah
+      = 2.1Ah
     
 
 
